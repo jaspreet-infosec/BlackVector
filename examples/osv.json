@@ -1,0 +1,1 @@
+[{"id":"DEMO-2026-1","summary":"Synthetic advisory for workflow demonstration only.","affected":[{"package":{"ecosystem":"PyPI","name":"example-package"},"versions":["1.0"]}]}]

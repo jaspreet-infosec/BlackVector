@@ -1,0 +1,25 @@
+{
+  "app": {
+    "window": {
+      "title": "BLACK VECTOR | BLACK OPS",
+      "minWidth": 760,
+      "minHeight": 500
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(levelname)s - %(message)s",
+    "file": "logs/acds.log"
+  },
+  "ui": {
+    "style": "Fusion",
+    "splash_duration": 2,
+    "tooltip_style": {
+      "background": "#1c242c",
+      "color": "#edf1f5",
+      "border": "1px solid #343f49",
+      "padding": "5px",
+      "border_radius": "3px"
+    }
+  }
+}

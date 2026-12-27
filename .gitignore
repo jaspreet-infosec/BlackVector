@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+logs/
+data/
+reports/
+vault/
+secure_vault/
+config/appearance.json
+screenshots/
+*.sqlite3
+*.sqlite3-*
+salt.bin

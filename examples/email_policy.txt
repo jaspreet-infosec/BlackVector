@@ -1,0 +1,3 @@
+v=spf1 -all
+v=DMARC1; p=reject
+v=DKIM1; p=FICTIONAL

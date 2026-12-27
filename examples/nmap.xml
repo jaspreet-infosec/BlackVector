@@ -1,0 +1,2 @@
+<?xml version="1.0"?>
+<nmaprun><host><address addr="192.0.2.10" addrtype="ipv4"/><ports><port protocol="tcp" portid="443"><state state="open" reason="synthetic"/><service name="https" product="ExampleServer" version="1.0"/></port><port protocol="tcp" portid="80"><state state="closed" reason="synthetic"/></port><port protocol="tcp" portid="25"><state state="filtered" reason="synthetic"/></port><port protocol="udp" portid="53"><state state="open|filtered" reason="synthetic"/></port></ports></host></nmaprun>

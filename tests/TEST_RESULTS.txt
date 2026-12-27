@@ -1,0 +1,102 @@
+BLACK VECTOR 3.1 / QUICK WEB — TEST REPORT
+
+test_all_palettes_valid (test_appearance.TestAppearance.test_all_palettes_valid) ... ok
+test_corrupt_config (test_appearance.TestAppearance.test_corrupt_config) ... ok
+test_custom_palette (test_appearance.TestAppearance.test_custom_palette) ... ok
+test_defaults (test_appearance.TestAppearance.test_defaults) ... ok
+test_invalid_values (test_appearance.TestAppearance.test_invalid_values) ... ok
+test_persistence (test_appearance.TestAppearance.test_persistence) ... ok
+test_qss_injection_rejected (test_appearance.TestAppearance.test_qss_injection_rejected) ... ok
+test_assets_scope (test_assessment.AssessmentTests.test_assets_scope) ... ok
+test_csv_formula_protection (test_assessment.AssessmentTests.test_csv_formula_protection) ... ok
+test_dns_mock (test_assessment.AssessmentTests.test_dns_mock) ... ok
+test_domain_validation (test_assessment.AssessmentTests.test_domain_validation) ... ok
+test_invalid_tcp (test_assessment.AssessmentTests.test_invalid_tcp) ... ok
+test_ip_geo_longest_prefix (test_assessment.AssessmentTests.test_ip_geo_longest_prefix) ... ok
+test_local_tcp_open (test_assessment.AssessmentTests.test_local_tcp_open) ... ok
+test_local_tcp_refused (test_assessment.AssessmentTests.test_local_tcp_refused) ... ok
+test_network_info (test_assessment.AssessmentTests.test_network_info) ... ok
+test_nmap_reject_entity (test_assessment.AssessmentTests.test_nmap_reject_entity) ... ok
+test_nmap_states (test_assessment.AssessmentTests.test_nmap_states) ... ok
+test_ping_fixed_loopback (test_assessment.AssessmentTests.test_ping_fixed_loopback) ... ok
+test_port_inventory_udp (test_assessment.AssessmentTests.test_port_inventory_udp) ... ok
+test_size_limit (test_assessment.AssessmentTests.test_size_limit) ... ok
+test_wappalyzer_import (test_assessment.AssessmentTests.test_wappalyzer_import) ... ok
+test_web_headers_and_meta (test_assessment.AssessmentTests.test_web_headers_and_meta) ... ok
+test_contrast (test_black_ops.BlackOpsTests.test_contrast) ... ok
+test_fresh_default (test_black_ops.BlackOpsTests.test_fresh_default) ... ok
+test_preserve_existing_theme (test_black_ops.BlackOpsTests.test_preserve_existing_theme) ... ok
+test_preset_matches_defaults (test_black_ops.BlackOpsTests.test_preset_matches_defaults) ... ok
+test_malformed_custom_does_not_discard_settings (test_profiles.TestProfiles.test_malformed_custom_does_not_discard_settings) ... ok
+test_malformed_dashboard (test_profiles.TestProfiles.test_malformed_dashboard) ... ok
+test_profile_invalid_theme (test_profiles.TestProfiles.test_profile_invalid_theme) ... ok
+test_profile_roundtrip (test_profiles.TestProfiles.test_profile_roundtrip) ... ok
+test_snapshot_independent (test_profiles.TestProfiles.test_snapshot_independent) ... ok
+test_api (test_suite30.Suite30.test_api) ... ok
+test_api_reject (test_suite30.Suite30.test_api_reject) ... ok
+test_branding_and_nav (test_suite30.Suite30.test_branding_and_nav) ... ok
+test_confirmation_requires_evidence (test_suite30.Suite30.test_confirmation_requires_evidence) ... ok
+test_consolidated_report (test_suite30.Suite30.test_consolidated_report) ... ok
+test_cookie_redaction (test_suite30.Suite30.test_cookie_redaction) ... ok
+test_coverage (test_suite30.Suite30.test_coverage) ... ok
+test_email (test_suite30.Suite30.test_email) ... ok
+test_evidence_integrity (test_suite30.Suite30.test_evidence_integrity) ... ok
+test_headers (test_suite30.Suite30.test_headers) ... ok
+test_invalid_evidence (test_suite30.Suite30.test_invalid_evidence) ... ok
+test_inventory_and_hash (test_suite30.Suite30.test_inventory_and_hash) ... ok
+test_kev (test_suite30.Suite30.test_kev) ... ok
+test_osv (test_suite30.Suite30.test_osv) ... ok
+test_osv_ranges_not_inferred (test_suite30.Suite30.test_osv_ranges_not_inferred) ... ok
+test_port_states (test_suite30.Suite30.test_port_states) ... ok
+test_projects_isolation (test_suite30.Suite30.test_projects_isolation) ... ok
+test_sarif (test_suite30.Suite30.test_sarif) ... ok
+test_technology (test_suite30.Suite30.test_technology) ... ok
+test_zap (test_suite30.Suite30.test_zap) ... ok
+test_history (test_tactical.TacticalTests.test_history) ... ok
+test_invalid_delta (test_tactical.TacticalTests.test_invalid_delta) ... ok
+test_legacy_order_migration (test_tactical.TacticalTests.test_legacy_order_migration) ... ok
+test_notes (test_tactical.TacticalTests.test_notes) ... ok
+test_presets_valid (test_tactical.TacticalTests.test_presets_valid) ... ok
+test_rate_elapsed (test_tactical.TacticalTests.test_rate_elapsed) ... ok
+test_search (test_tactical.TacticalTests.test_search) ... ok
+test_local_snapshot (test_typography_inventory.InventoryTests.test_local_snapshot) ... ok
+test_unavailable (test_typography_inventory.InventoryTests.test_unavailable) ... ok
+test_units (test_typography_inventory.InventoryTests.test_units) ... ok
+test_brand (test_typography_inventory.TypographyTests.test_brand) ... ok
+test_defaults (test_typography_inventory.TypographyTests.test_defaults) ... ok
+test_font_names (test_typography_inventory.TypographyTests.test_font_names) ... ok
+test_profile (test_typography_inventory.TypographyTests.test_profile) ... ok
+test_range_and_legacy (test_typography_inventory.TypographyTests.test_range_and_legacy) ... ok
+test_categories_and_shape (test_web_quick.QuickWebTests.test_categories_and_shape) ... ok
+test_combined_report (test_web_quick.QuickWebTests.test_combined_report) ... ok
+test_cookie_and_sensitive_redaction (test_web_quick.QuickWebTests.test_cookie_and_sensitive_redaction) ... ok
+test_empty_headers (test_web_quick.QuickWebTests.test_empty_headers) ... ok
+test_mail_policy_exact_domain_redacted (test_web_quick.QuickWebTests.test_mail_policy_exact_domain_redacted) ... ok
+test_mail_policy_timeout_not_absence (test_web_quick.QuickWebTests.test_mail_policy_timeout_not_absence) ... ok
+test_single_http_request_no_redirect (test_web_quick.QuickWebTests.test_single_http_request_no_redirect) ... ok
+test_technology_and_findings (test_web_quick.QuickWebTests.test_technology_and_findings) ... ok
+test_uncertainty_and_no_false_scan (test_web_quick.QuickWebTests.test_uncertainty_and_no_false_scan) ... ok
+test_url_validation (test_web_quick.QuickWebTests.test_url_validation) ... ok
+test_head_local (test_workbench23.Workbench23.test_head_local) ... ok
+test_pdf (test_workbench23.Workbench23.test_pdf) ... ok
+test_pty_job_control (test_workbench23.Workbench23.test_pty_job_control) ... ok
+test_sbom (test_workbench23.Workbench23.test_sbom) ... ok
+test_target_open (test_workbench23.Workbench23.test_target_open) ... ok
+test_target_ping_single (test_workbench23.Workbench23.test_target_ping_single) ... ok
+test_target_validation (test_workbench23.Workbench23.test_target_validation) ... ok
+test_url_validation (test_workbench23.Workbench23.test_url_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 85 tests in 1.856s
+
+OK
+
+Python compilation: passed.
+
+GUI smoke test: blocked (missing PySide6).
+Traceback (most recent call last):
+  File "/tmp/black-vector-check-w7_9ax1t/app/verify_local.py", line 18, in <module>
+    from PySide6.QtWidgets import QApplication,QMainWindow
+ModuleNotFoundError: No module named 'PySide6'
+
+Only loopback HTTP/TCP and synthetic/mocked DNS tests were run. No external target assessment was performed.

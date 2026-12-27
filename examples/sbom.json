@@ -1,0 +1,1 @@
+{"bomFormat":"CycloneDX","specVersion":"1.5","components":[{"name":"example-package","version":"1.0","type":"library","purl":"pkg:pypi/example-package@1.0"}]}

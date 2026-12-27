@@ -1,0 +1,1 @@
+{"openapi":"3.0.3","info":{"title":"Synthetic API","version":"1.0"},"security":[{"demoAuth":[]}],"paths":{"/demo":{"get":{"security":[],"responses":{"200":{"description":"OK"}}}},"/account":{"get":{"responses":{"200":{"description":"OK"}}}}}}
