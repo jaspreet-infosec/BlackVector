@@ -1,6 +1,5 @@
-# network_audit.py
 import logging
-import nmap
+import python_nmap as nmap
 import xml.etree.ElementTree as ET
 import json
 import subprocess
