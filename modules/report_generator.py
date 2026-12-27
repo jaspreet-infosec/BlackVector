@@ -6,6 +6,7 @@ from typing import Dict, List, Optional, Union
 from .network_audit import NetworkAudit
 from .mil_nikto import NiktoScanner
 
+
 class ReportGenerator:
     def __init__(self, output_dir: str = "reports"):
         self.output_dir = Path(output_dir)
